@@ -1,7 +1,7 @@
 ### Aula 3 - Leitura de Software
 
 **a-** nl Documento.txt <p>
-**b-** wc -l *.java | sort -rn <p>
+**b-** for a in `find . -name "*.txt"`; do wc -l $a; done | sort -r<p>
 **c-** find *Test.java -type f| wc -l <p>
 **d-** grep -r main -l <p>
 
