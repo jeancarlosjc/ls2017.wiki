@@ -4,3 +4,20 @@ Java :
 * NetBeans : https://netbeans.org/
 * Eclipse  : http://www.eclipse.org/
 * JEdit    : http://www.jedit.org/
+
+C# : 
+* Visual Studio : https://www.visualstudio.com/
+* MonoDevelop : http://www.monodevelop.com/
+* SharpDevelop : www.icsharpcode.net/
+
+JavaScript : 
+* SproutCore : http://sproutcore.com/
+* ActiveState Komodo IDE 7: http://www.activestate.com/komodo-ide
+* Eclipse JavaScript Development Tools: http://www.eclipse.org/webtools/jsdt/
+
+Swift : 
+* AppCode : https://www.jetbrains.com/objc/
+* Xcode   : https://developer.apple.com/xcode/
+* CodeRunner 2: https://coderunnerapp.com/
+
+### (ii) cite ambientes integrados de desenvolvimento oferecidos como serviços na web
