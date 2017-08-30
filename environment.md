@@ -39,3 +39,16 @@ JavaScript :
 
 Swift : 
 * XCTest : https://developer.apple.com/documentation/xctest
+
+### (iv) cite uma ferramenta para gerenciamento de pacotes (package manager) para cada uma das linguagens citadas acima, juntamente com o link correspondente.
+
+Java : 
+* Chocolatey : https://chocolatey.org/
+C# : 
+* NuGet : https://www.nuget.org/
+
+JavaScript : 
+* Bower : https://bower.io/
+
+Swift : 
+* Swift Packet Manager (SPM) : https://swift.org/package-manager/
