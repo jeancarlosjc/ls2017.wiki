@@ -22,3 +22,10 @@ Ele consegue isso favorecendo a convenção sobre a configuração. Basta que vo
 
 Mercurial : Ferramenta distribuída de controle de revisão/versões para desenvolvedores de software . Os principais objetivos de design da Mercurial incluem alto desempenho e escalabilidade, desenvolvimento descentralizado, desenvolvimento colaborativo totalmente distribuído, manuseio robusto de arquivos de texto simples e binários e recursos avançados de ramificação e fusão. É principalmente orientado por linha de comando , mas as extensões gráficas da interface do usuário estão disponíveis, por exemplo , TortoiseHg e vários IDEsOferecer suporte para controle de versão com Mercurial.
 
+IntelliJ IDEA : Uma IDE para desenvolvimento de softwares, fornece alguns recursos como conclusão do código, navegação pelo código, etc. Suporta sistemas de controle de versão como GIT , Mercurial , Perforce e SVN . Bancos de dados como o Microsoft SQL Server , ORACLE , PostgreSQL e MySQL podem ser acessados ​​diretamente do IDE. Suporta inúmeras linguagens, principalmente na versão Ultimate.
+
+VMware :  É um software/máquina virtual que permite a instalação e utilização de um sistema operacional dentro de outro dando suporte real a software de outros sistemas operativos. Semelhante ao Virtual Box, é muito utilizado em ambientes de desenvolvimento, onde é necessário testar uma aplicação em várias plataformas, simulação de instalações complexas de rede, migração e consolidação de servidores antigos.
+
+Vaadin : Um framework de código aberto para desenvolvimento de aplicações Web, a forma de programação é muito próxima daquela adotada na construção de aplicações Swing. A instalação segue o roteiro padrão da maioria dos frameworks Java
+
+Jenkins : Software que permite a integração contínua. O Jenkins será instalado em um servidor onde a compilação central ocorrerá. Podemos integrar a Jenkins com uma série de tecnologias de teste e implantação.
