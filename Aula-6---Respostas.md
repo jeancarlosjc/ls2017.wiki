@@ -29,3 +29,5 @@ VMware :  É um software/máquina virtual que permite a instalação e utilizaç
 Vaadin : Um framework de código aberto para desenvolvimento de aplicações Web, a forma de programação é muito próxima daquela adotada na construção de aplicações Swing. A instalação segue o roteiro padrão da maioria dos frameworks Java
 
 Jenkins : Software que permite a integração contínua. O Jenkins será instalado em um servidor onde a compilação central ocorrerá. Podemos integrar a Jenkins com uma série de tecnologias de teste e implantação.
+
+UX: Tem o objetivo de compreender os anseios do usuário para desenvolver formas de interação que alcancem o máximo de satisfação. Vários fatores são responsáveis pela percepção final do usuário, mas o mais comum é a interface. 
