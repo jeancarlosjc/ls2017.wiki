@@ -45,3 +45,9 @@ WebSphere : Plataforma de software de integração da IBM. Inclui toda a infraes
 TravisCI :  Plataforma/serviço de Integração Contínua, que é free para todos os projetos open source hospedados no GitHub. Com apenas um arquivo chamado .travis.yml contendo algumas informações sobre o projeto, podemos produzir builds automatizados com todas as mudanças, para o branch master ou outro, e até mesmo através de pull request.
 
 Groovy : Outra linguagem de programação orientada a objetos, com características de Python, Ruby e Smalltalk e foi projetada para rodar na Java Virtual Machine (JVM), o que faz com que ela seja multiplataforma. Isso quer dizer que o mesmo código Groovy pode ser executado no Windows, Linux, Mac ou outro, bastando que a máquina possua uma JVM para interpretá-lo, podendo assim rodar o código feito com Java, o que atrai os desenvolvedores.
+
+### (c) Por que você usaria algumas das “novas” tecnologias?
+
+Na verdade eu tenho gostado muito de conhecer essas novas ferramentas, pois reforça o que foi relatado pelo Professor Fábio em um diálogo em sala de aula, onde nos traz a reflexão de que é essencial conhecer vários ambientes/ferramentas e formas de realizar uma determinada atividade no contexto da Engenharia de Software.
+Nesse documento possuem várias ferramentas interessantes e também explora a utilização de cada uma, o que gera despertamento e curiosidade em alguns casos.
+Por esses motivos, eu utilizaria algumas dessas tecnologias pelo fato da estabilidade, confiança e usabilidade conforme demonstrado nessas pesquisas (nos relatórios), além de possuírem determinas funcionalidades especificas que nos auxilia em um em desenvolvimento ou desenvolvido. 
