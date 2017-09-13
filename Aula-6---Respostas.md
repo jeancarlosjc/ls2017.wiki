@@ -1,5 +1,5 @@
 ### (a) Quantas Tecnologias são referenciadas nos dois documentos;
-
+122
 ### (b) Ambiente-se com as tecnologias citadas:
 
 Apache Cassandra - Criado pelo facebook, é um projeto de sistema de banco de dados distribuído, é uma escolha ideal para quem precisa de escalabilidade e alta disponibilidade sem comprometer o desempenho. O modelo de dados do apache cassandra oferece a conveniência de índices de coluna com o desempenho de atualizações estruturado em log, um forte apoio para a desnormalização evisões materializadas e poderoso built-in de armazenamento em cache. É utilizado por grandes empresas como CERN , Comcast , eBay , GitHub ,GoDaddy , Hulu , Instagram , Intuit , Netflix ,Reddit , The Weather Channel , e mais de 1500 mais empresas que têm grandes conjuntos de dados ativos.
