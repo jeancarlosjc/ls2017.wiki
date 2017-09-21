@@ -9,9 +9,11 @@ http://mesos.apache.org/
 * 58 - Cake and Fake <p>
 Foi reconhecido quando a comunidade .NET começou a desenvolver alternativas para o MSBuild que são mais fáceis de manter e mais flexíveis, e evoluem de forma mais fluida à medida que um projeto cresce. Duas dessas alternativas são Cake and Fake. Cake usa uma DSL construída em C #, enquanto Fake usa F #. Cada um viu um crescimento significativo ao longo do ano passado e provou ser uma alternativa viável para o MSBuild para orquestrar tarefas comuns de compilação em projetos .NET.
 https://cakebuild.net/
-* 64
+* 64 - <p>
+
 * 68
 * 75
-* 81
+* 81 - Redux <p>
+
 * 91
 * 94
