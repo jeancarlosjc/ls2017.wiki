@@ -14,14 +14,14 @@ https://cakebuild.net/
 Com a evolução das ferramentas que gerenciam senhas e segredos em códigos desenvolvidos, Talisma é uma ferramenta de análise de repositório, como o Gitrob, porém mais pró-ativas, Talisma faz um scanner no código gerando combinações de padrões predefinidos.
 https://github.com/thoughtworks/talisman
 
-* 68
+* 68 <p>
 https://github.com/confluentinc/bottledwater-pg
 
 * 75 - Spinnaker <p>
-Spinnaker é uma plataforma de entrega (criada pela NetFlix) contínua multi-nuvem de fonte aberta para liberar mudanças de software com alta velocidade e confiança, possui também pipelines de evolução que executam testes, utilizam várias bibliotecas e ferramentas, por exemplo, git events, Jenkins, Travis CI, Docker, CRON, etc. 
+Spinnaker é uma plataforma de entrega (criada pela NetFlix) contínua multi-nuvem de fonte aberta para liberar mudanças de software com alta velocidade e confiança, possui também pipelines de evolução que executam testes, utilizam várias bibliotecas e ferramentas, por exemplo, git events, Jenkins, Travis CI, Docker, CRON, etc.
+Criado na Netflix, foi testado em várias partes em milhões de implementações. Ele combina um poderoso e flexível sistema de gerenciamento de pipeline com integrações para os principais provedores de nuvem.
 https://www.spinnaker.io/
 
-Criado na Netflix, foi testado em várias partes em milhões de implementações. Ele combina um poderoso e flexível sistema de gerenciamento de pipeline com integrações para os principais provedores de nuvem.
 * 81 - Redux <p>
 Uma ferramenta que traz muitas funcionalidades, bibliotecas, auxiliando no desenvolvimento de códigos em JavaScript de maneira mais fácil. O que mais atrai na ferramenta, é devido podermos verificar as mudanças em tempo real do código, combinada com um depurador de viagem no tempo do projeto. Quem é acostumado a utilizar o WordPress, pode conhecer a ferramenta Redux Framework.
 http://redux.js.org/
