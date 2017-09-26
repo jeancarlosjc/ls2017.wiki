@@ -28,6 +28,7 @@ http://redux.js.org/
 
 * 91 - Caffe <p>
 Um framework deep learning com foco em visões de telas, possui uma arquitetura expressiva na qual modelos e otimização são definidos por configuração sem codificação rígida. O código extensível promove o desenvolvimento ativo. No primeiro ano de Caffe, foi conquistado por mais de 1.000 desenvolvedores e muitas contribuições importantes contribuíram. Graças a esses contribuintes, o framework acompanha o estado da arte tanto no código como nos modelos. Esse framework Caffe já possui projetos de pesquisa acadêmica, protótipos de inicialização e até mesmo aplicações industriais em larga escala em visão, fala e multimídia. 
+http://caffe.berkeleyvision.org/
 
 * 94 - Instana <p>
 Um gerenciador de desempenho de aplicativos, o foco dessa aplicação é o fato de que atualmente a infra estrutura dos aplicativos mudam conforme a tecnologia avança, então é necessário ter uma aplicação automatizada que mapeia as mudanças e reeloca cada aplicação mantendo um desempenho melhor conforme suas mudanças. Possui gráficos, alertas de desempenho, tabelas com vários dados referente a desempenho, etc.
