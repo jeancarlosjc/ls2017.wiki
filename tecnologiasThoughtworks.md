@@ -1,4 +1,7 @@
-* 21
+* 21 - CI theatre <p>
+Utilizada para análise de integração entre componentes de um software, visando a integração continua, o servidor CI constrói o projeto e executa testes para garantir que todo o sistema de software realmente esteja integrado e esteja em um estado sempre liberável, satisfazendo assim os princípios da entrega contínua. Porém nem todos os desenvolvedores seguem conforme esperado, realizando uma "integração" menos real e detalhada do software.
+Artigo referente a integração continua e práticas : https://martinfowler.com/articles/continuousIntegration.html
+
 * 25 - Linux Security Modules <p>
 O Linux Security Modules ( LSM ) é uma estrutura que permite que o kernel do Linux ofereça suporte a uma variedade de modelos de segurança do computador, evitando a escolha de somente um modelo a qualquer implementação de segurança. A estrutura está licenciada nos termos da GNU General Public License e é parte padrão do kernel do Linux desde o Linux 2.6. Apparmor , SELinux , Smack e TOMOYO Linux são os módulos atualmente aceitos no kernel oficial.
 http://www.kroah.com/linux/talks/usenix_security_2002_lsm_paper/lsm.pdf
@@ -14,8 +17,8 @@ https://cakebuild.net/
 Com a evolução das ferramentas que gerenciam senhas e segredos em códigos desenvolvidos, Talisma é uma ferramenta de análise de repositório, como o Gitrob, porém mais pró-ativas, Talisma faz um scanner no código gerando combinações de padrões predefinidos.
 https://github.com/thoughtworks/talisman
 
-* 68 <p>
-https://github.com/confluentinc/bottledwater-pg
+* 68 - Boottlewater <p> 
+Essa ferramenta é utilizada para quem utiliza vários dados que seguem um fluxo e durante esse fluxo há mudanças. Convertendo as mudanças no log escrito da PostgreSQL em eventos Kafka, o que se torna uma desvantagem da ferramenta, no entanto, é que você está vinculado a eventos de banco de dados de baixo nível em vez de eventos de negócios de nível superior, que é recomendado como base para uma arquitetura orientada a eventos. https://github.com/confluentinc/bottledwater-pg
 
 * 75 - Spinnaker <p>
 Spinnaker é uma plataforma de entrega (criada pela NetFlix) contínua multi-nuvem de fonte aberta para liberar mudanças de software com alta velocidade e confiança, possui também pipelines de evolução que executam testes, utilizam várias bibliotecas e ferramentas, por exemplo, git events, Jenkins, Travis CI, Docker, CRON, etc.
