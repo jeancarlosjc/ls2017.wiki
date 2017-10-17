@@ -1,6 +1,7 @@
 ### Análise Ferramenta JArchitect
 
-Foi realizado o download da Ferramenta, possui uma ampla dimensão de análise, porém possui uma fácil instalação e usabilidade.
+Foi realizado o download da Ferramenta através do site https://www.jarchitect.com/ , a instalação não é complexa e possui 
+portabilidade para vários Sistemas Operacionais.
 
 Após a criação do projeto, utilizando o código de um projeto opensource onde é um sistema simples de uma locadora, que foi compilada no IntelliJ, é possível realizar análises na qual traz informações referentes a métricas, padrões de arquitetura, refatoração, etc.
 
