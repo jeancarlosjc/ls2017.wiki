@@ -19,5 +19,9 @@ Após executar e analisar a ferramenta,  identifiquei uma funcionalidade muito i
 
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/ComplexidadeCiclomatica.png?raw=true)
 
+Não é uma boa prática códigos com inúmeros comentários, pois o código precisa ser o mais legível possível sem depender de tantos comentários no decorrer do código, essa ferramenta identifica a porcentagem de comentários que possui no código analisado.
+
+![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/Coment%C3%A1rios.png?raw=true)
+
 Há possibilidade de exportar relatórios em .html com informações e gráficos referente a análises realizadas pela ferramenta, foi inserido o .pdf do relatório, que está disponível no diretório jeancarlosjc/ls2017/images 
 
