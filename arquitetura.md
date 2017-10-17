@@ -6,7 +6,11 @@ Após a criação do projeto, utilizando o código de um projeto opensource onde
 
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/Diagnostico.png?raw=true)
 
-Analisando a ferramenta, identifiquei uma funcionalidade muito interessante dentre várias que ela possui, que é a capacidade de identificar "Code smell" no código de forma automatizada, identificando pontos que não estão incorretos, mas que podem ser melhorados e aperfeiçoados. Nesse print podemos identificar a ampla análise que pode ser realizada, métodos muito grandes e com maior complexidade, métodos com muitas variáveis locais, tipos com baixa coesão, etc.
+A ferramenta também possui integração com outras importantes ferramentas, como Sonar, Jenkins, Hudson...
+
+![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/Integra%C3%A7%C3%A3o.png?raw=true)
+
+Após executar e analisar a ferramenta,  identifiquei uma funcionalidade muito interessante dentre várias que ela possui, que é a capacidade de identificar "Code smell" no código de forma automatizada, identificando pontos que não estão incorretos, mas que podem ser melhorados e aperfeiçoados. Nesse print podemos identificar a ampla análise que pode ser realizada, métodos muito grandes e com maior complexidade, métodos com muitas variáveis locais, tipos com baixa coesão, etc.
 
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/CodeSmell.png?raw=true)
 
