@@ -19,7 +19,7 @@ Após executar e analisar a ferramenta,  identifiquei uma funcionalidade muito i
 
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/ComplexidadeCiclomatica.png?raw=true)
 
-Não é uma boa prática códigos com inúmeros comentários, pois o código precisa ser o mais legível possível sem depender de tantos comentários no decorrer do código, essa ferramenta identifica a porcentagem de comentários que possui no código analisado.
+Não é uma boa prática códigos com inúmeros comentários, pois o mesmo precisa ser o mais legível possível sem depender de tantos comentários, logo, essa ferramenta identifica a porcentagem de comentários que possui no código analisado.
 
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/Coment%C3%A1rios.png?raw=true)
 
