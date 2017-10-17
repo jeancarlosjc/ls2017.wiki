@@ -3,7 +3,7 @@
 Foi realizado o download da Ferramenta através do site https://www.jarchitect.com/ , a instalação não é complexa e possui 
 portabilidade para vários Sistemas Operacionais.
 
-Após a criação do projeto, utilizando o código de um projeto opensource onde é um sistema simples de uma locadora, que foi compilada no IntelliJ, é possível realizar análises na qual traz informações referentes a métricas, padrões de arquitetura, refatoração, etc.
+Após a criação do projeto, utilizando o código de um projeto opensource de um sistema simples de uma locadora, que foi compilada no IntelliJ, é possível realizar análises na qual traz inúmeras informações referentes a métricas, padrões de arquitetura, refatoração, etc.
 
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/Diagnostico.png?raw=true)
 
