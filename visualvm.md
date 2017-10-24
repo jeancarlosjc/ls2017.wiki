@@ -12,11 +12,11 @@ Destaco aqui o gráfico da  “Heap”, que mostra o que a aplicação está con
 
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/Imagens%20VisualVM/Graficos.png?raw=true)
 
-Ao clicar na aba Threads, visualizamos uma grande funcionalidade, onde nos informa sobre as Threads ocorridas na execução do Software, informando quais estão executando, esperando, parados...
+Ao clicar na aba Threads, visualizamos importantes informações referentes a Threads, na qual identifica o status de cada uma, quais estão executando, aguardando, parados...
 
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/Imagens%20VisualVM/Thread.png?raw=true)
 
-É possível visualizar o desempenho das Threads na CPU em tempo real, na qual nos informa um gráfico.
+É possível visualizar o desempenho das Threads na CPU em tempo real, na qual nos informa um gráfico que vai alterando na medida em que os dados mudam.
 
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/Imagens%20VisualVM/Thread%20CPU.png?raw=true)
 
@@ -24,5 +24,5 @@ Possui também uma funcionalidade importante, na qual é o monitoramento da util
 
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/Imagens%20VisualVM/Mem%C3%B3ria.png?raw=true)
 
-As funcionalidades não acabam aqui, podemos também inserir plugins como o TomCat. Em resumo geral, gostei muito da ferramenta, nos auxilia muito ao desenvolver um projeto, pois conseguimos mensurar  o desempenho do software em tempo real, assim diminuindo riscos e custos, na qual diminuirá o percentual de manutenções futuras, como ajuste de memória ou qualquer alteração que impacta no processamento da CPU, memória, etc. 
-
+As funcionalidades não acabam aqui, podemos também inserir plugins como o TomCat. Em resumo geral, gostei muito da ferramenta, nos auxilia muito ao desenvolver um projeto, pois conseguimos mensurar  o desempenho do software em tempo real, assim diminuindo riscos e custos, na qual diminuirá o percentual de manutenções futuras, como ajuste de memória ou qualquer alteração que impacta no processamento da CPU, memória, etc. <p>
+Esses prints podem ser visualizados no diretório : _ls2017/Images/Imagens VisualVM/_
