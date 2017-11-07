@@ -17,4 +17,5 @@ Na minha opinião, a ferramenta se torna útil a partir do momento que conseguim
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/SoftVis/Linhas%20por%20c%C3%B3digo.png?raw=true)
 
 <p> Informando variações e nomes de pacotes
+
 ![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/SoftVis/Print.png?raw=true)
