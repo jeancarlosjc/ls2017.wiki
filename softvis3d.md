@@ -11,3 +11,10 @@ ok
 ### (c) faça uma avaliação de um parágrafo sobre a ferramenta (você pode esclarecer porque considera a ferramenta útil ou não). <p>
 
 Na minha opinião, a ferramenta se torna útil a partir do momento que conseguimos utilizar suas funcionalidades, pois existe um grande variedade de visualizações que nos auxiliam na monitorização e desenvolvimento do código. Assim, sendo mais ágil e fácil identificar informações relevantes que está ocorrendo no decorrer do desenvolvimento/manutenção.
+
+<p> Análise de Linhas por código
+
+![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/SoftVis/Linhas%20por%20c%C3%B3digo.png?raw=true)
+
+<p> Informando variações e nomes de pacotes
+![](https://github.com/jeancarlosjc/ls2017/blob/master/Images/SoftVis/Print.png?raw=true)
